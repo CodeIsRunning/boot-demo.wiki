@@ -23,3 +23,9 @@ Welcome to the boot-demo wiki!
 [聊一聊jdk8里的日期时间工具类](https://mp.weixin.qq.com/s?__biz=MzIxMTExMjgyNQ==&mid=2247483765&idx=1&sn=3215e1776373e28f45e38a53c7c79650&chksm=975b0763a02c8e75a6abc33f2883ed51c0029da79024c615f5dcc6c8baed4c1b713968ee0a79&token=461097867&lang=zh_CN#rd) [git地址](https://github.com/CodeIsRunning/boot-demo/tree/master/date-demo)
 
 [spring boot 之 mapstruct的使用（一）](https://mp.weixin.qq.com/s?__biz=MzIxMTExMjgyNQ==&mid=2247483782&idx=1&sn=2c6ea9dc58198329aef608162265ca5f&chksm=975b0790a02c8e867a4fc82c5a6cefe2613c715a67691460d8d45f81fc768804a248c961da78&token=461097867&lang=zh_CN#rd) 
+
+[spring boot 之 mapstruct的使用（二）](https://mp.weixin.qq.com/s?__biz=MzIxMTExMjgyNQ==&mid=2247483783&idx=1&sn=956cb900f294f0ead50e12aa9e008db9&chksm=975b0791a02c8e87e8f230f649ea72566d3129a63bbf0505de2bea5d4213f17db46a2d3a1e8d&token=461097867&lang=zh_CN#rd) [git地址](https://github.com/CodeIsRunning/boot-demo/tree/master/mapstruct-demo)
+
+[spring boot 之 把项目打包成war包](https://mp.weixin.qq.com/s?__biz=MzIxMTExMjgyNQ==&mid=2247483784&idx=1&sn=81c53c79ebb9f57f6d54f330ec2e7e4e&chksm=975b079ea02c8e885d01bdf045635ba0a0e44517a12811732c6a19e0d85bf118c1bc2a4105b1&token=461097867&lang=zh_CN#rd) [git地址](https://github.com/CodeIsRunning/boot-demo/tree/master/war-demo)
+
+[spring boot 之 解决跨域的两种姿势](https://mp.weixin.qq.com/s?__biz=MzIxMTExMjgyNQ==&mid=2247483785&idx=1&sn=ca529034bd7a824ba2a0af7d7d15ef95&chksm=975b079fa02c8e890978a19b4b0b1c8687ad0cbd0c042e4da46f140c6f1c14d4dcc606a0e53d&token=461097867&lang=zh_CN#rd) [git地址](https://github.com/CodeIsRunning/boot-demo/tree/master/cross-demo)
